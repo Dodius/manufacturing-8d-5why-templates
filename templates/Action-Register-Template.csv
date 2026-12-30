@@ -1,0 +1,5 @@
+Action_ID,Source_Ref,Category,Action_Description,Owner,Department,Due_Date,Status,Verification_Method,Verification_Evidence,Closed_Date
+ACT-001,8D-2026-001,Containment,100% sort of finished goods warehouse lots L261201-L261210,J. Kowalski,Quality,2026-12-31,Open,Sort log + clean point label audit,,
+ACT-002,8D-2026-001,Occurrence,Install optical presence sensor on Station 4 fixture,M. Weber,Manufacturing Eng,2027-01-08,Open,Red-rabbit test 30/30 rejects,,
+ACT-003,8D-2026-001,Escape,Add red-rabbit verification at shift start to Control Plan,A. Nowak,Quality Eng,2027-01-10,Open,Signed Control Plan Rev C + 3 shift logs,,
+ACT-004,8D-2026-001,Systemic,Update PFMEA Rev D and read-across to Line 2 & Line 3,A. Nowak,Quality Eng,2027-01-15,Open,PFMEA Rev D + Line 2/3 audit sign-off,,
